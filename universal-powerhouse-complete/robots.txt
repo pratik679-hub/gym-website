@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /member/
+Disallow: /backend/
+Disallow: /assets/invoices/
+Disallow: /assets/uploads/
+Disallow: /database/
+
+Sitemap: https://www.universalpowerhouse.com/sitemap.xml
